@@ -1,0 +1,29 @@
+html, body { /* 設定頁面根元素的基礎版面。 */
+  width: 100%; /* 讓頁面寬度填滿瀏覽器視窗。 */
+  height: 100%; /* 讓頁面高度填滿瀏覽器視窗。 */
+  margin: 0; /* 移除瀏覽器預設外距。 */
+  padding: 0; /* 移除瀏覽器預設內距。 */
+  overflow: hidden; /* 避免頁面因畫布而出現捲動條。 */
+} /* 結束頁面根元素樣式。 */
+
+body { /* 設定兩個畫布共用的定位參考。 */
+  position: relative; /* 讓畫布依視窗固定定位。 */
+} /* 結束頁面本體樣式。 */
+
+canvas { /* 設定所有畫布的基本顯示方式。 */
+  display: block; /* 移除畫布預設的行內基線空隙。 */
+} /* 結束畫布基本樣式。 */
+
+#three-canvas { /* 設定 Three.js 場景畫布的底層外觀。 */
+  position: fixed; /* 將 3D 畫布固定在瀏覽器視窗。 */
+  inset: 0; /* 讓畫布貼齊視窗四側。 */
+  z-index: 0; /* 將 3D 場景放在畫面底層。 */
+  pointer-events: none; /* 讓滑鼠事件穿透到底層畫布以下。 */
+} /* 結束 Three.js 畫布樣式。 */
+
+#p5-canvas { /* 設定 p5.js 透明互動畫布的上層外觀。 */
+  position: fixed; /* 將 p5.js 畫布固定在瀏覽器視窗。 */
+  inset: 0; /* 讓 p5.js 畫布貼齊視窗四側。 */
+  z-index: 1; /* 將 p5.js 畫布放在 3D 場景上方。 */
+  background: transparent; /* 保持 p5.js 畫布背景透明。 */
+} /* 結束 p5.js 畫布樣式。 */
